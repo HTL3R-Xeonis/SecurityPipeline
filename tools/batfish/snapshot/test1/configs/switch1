@@ -1,0 +1,20 @@
+hostname switch1
+!
+vlan 10
+ name 10
+!
+interface Vlan10
+ ip address 10.0.2.2 255.255.255.0
+ no shutdown
+!
+interface GigabitEthernet0/1
+ switchport mode access
+ switchport access vlan 10
+ no shutdown
+!
+interface GigabitEthernet0/2
+ switchport mode access
+ switchport access vlan 10
+ no shutdown
+!
+end
