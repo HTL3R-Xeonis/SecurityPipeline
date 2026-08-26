@@ -3,3 +3,5 @@ venv/
 .idea/
 __pycache__/
 *.pyc
+config.local.json
+snapshots
